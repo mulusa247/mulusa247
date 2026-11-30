@@ -26,5 +26,5 @@ Telkom University
 D3 Rekayasa Perangkat Lunak Aplikasi
 
 ## 📫 Connect With Me
-- LinkedIn: [My LinkedIn]([LINK_LINKEDIN](https://www.linkedin.com/in/muhammad-sahib-7b38a5387/))
+- LinkedIn: [My LinkedIn](LINK_LINKEDIN](https://www.linkedin.com/in/muhammad-sahib-7b38a5387/))
 - GitHub: [My GitHub](LINK_GITHUB)
